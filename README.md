@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Projet archivé, repris dans [SecuredFiles](https://github.com/PicselVaot/SecuredFiles)** (`pip install SecuredFiles`).
+> SecuredFiles chiffre avec Fernet au lieu de l'API Windows : il fonctionne sur tous les systèmes.
+
+---
+
 # Win32Security
 
 #### _Data secured by the Windows API_
