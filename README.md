@@ -10,7 +10,7 @@
 
 Author:
 -------
-- [Axelle (LassaInora) VIANDIER](mailto:picselvaot@gmail.com)
+- [Axelle VIANDIER (Picsel)](mailto:picselvaot@gmail.com)
 
 License:
 --------
@@ -29,9 +29,9 @@ Version:
 
 ## Links
 
-- [Personal GitHub](https://github.com/LassaInora)
-- [GitHub project](https://github.com/LassaInora/Win32Security)
-- [Website project](https://lassainora.fr/projets/librairies/Win32Security)
+- [Personal GitHub](https://github.com/PicselVaot)
+- [GitHub project](https://github.com/PicselVaot/Win32Security)
+- [Website](https://picselvaot.fr)
 - [Pypi project](https://pypi.org/project/Win32Security/)
 
 --------
